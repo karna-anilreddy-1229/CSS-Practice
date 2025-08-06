@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>translate</title>
+    <style>
+        .container{
+            background-color: red;
+            height: 1600px;
+        }
+        .block{
+            /* border: 2px solid black; */
+            width: 50vw;
+            height: 400px;
+            /* transform: translate(134px,54px) ; */
+            /* transform-origin: 0; */
+            /* transform:scale(2,2); */
+            /* transform: scaleY(3); */
+            /* transform: skew(10deg); */
+            /* transform:  rotatez(34deg) ; */
+            display: inline;
+        }
+        .cr7{
+            height: 700px;
+            /* border: 2px solid white; */
+            display: inline;
+            animation: reddy 1s ease-in 0.5s 3 reverse;
+        }
+        img{
+            width: 430px;
+            transition-property: width;
+            transition-duration: 1s;
+            transition-timing-function: ease-in;
+            transition-delay: 3s;
+            
+        }
+        @keyframes reddy {
+            from{
+                width:400px;
+            }
+            to{
+                width:200px;
+            }
+        }
+        /* .anil{
+            animation: reddy 1s ease-in 0.5s 3 reverse;
+        } */
+        img:hover{
+            width: 250px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="block">
+            <img src="https://t4.ftcdn.net/jpg/09/93/16/35/240_F_993163518_xiVkIg0R4gGBF0iQ0vNmFbsZnDeMc6R9.jpg" alt="">
+        </div>
+        <div class="cr7">
+    <img  src="rama.webp" alt="">
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+</head>
+<style>
+    .container{
+        background-color: beige;
+        height: 100vh;
+        width: 100vw;
+    }
+    .box{
+        background-color: black;
+        color: white;
+        height: 350px;
+        width: 400px;
+        justify-content: center;
+        align-content: center;
+        text-align: center;
+        animation-name: width;
+        animation-duration: 3s;
+        animation-delay: 1s;
+        animation-iteration-count: 3;
+        animation-direction: alternate-reverse;
+    }
+    @keyframes width {
+        from{
+            width: 250px;
+        }
+        to{
+            width: 500px;
+        }
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="box"><img src="shiva.jpg" alt=""width=300px></div>
+    </div>
+    
+</body>
+</html>
